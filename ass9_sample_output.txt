@@ -1,0 +1,48 @@
+Raw dataset:
+     Name  Marks  Attendance Branch
+0   Yash   80.0          90     CS
+1     Om   75.0          85     cs
+2  Rahul    NaN          80     IT
+3   Amit   90.0          95     IT
+4  Rohan   85.0          88     CS
+5    Raj   78.0          92     CS
+6    Sam   82.0          87     IT
+7   Neha  300.0          50     IT
+Missing values:
+ Name          0
+Marks         1
+Attendance    0
+Branch        0
+dtype: int64
+Cleaned data:
+     Name  Marks  Attendance Branch
+0   Yash   80.0        90.0     CS
+1     Om   75.0        85.0     CS
+2  Rahul   81.0        80.0     IT
+3   Amit   90.0        95.0     IT
+4  Rohan   85.0        88.0     CS
+5    Raj   78.0        92.0     CS
+6    Sam   82.0        87.0     IT
+7   Neha   81.0        50.0     IT
+Marks outliers: [90.0]
+Attendance outliers: [50.0]
+Transformed data:
+  Name  Marks  Attendance Branch  Marks_Scaled     Grade
+ Yash 80.000      90.000     CS       0.80000      Good
+   Om 75.000      85.000     CS       0.75000      Good
+Rahul 81.000      80.000     IT       0.81000 Excellent
+ Amit 87.625      95.000     IT       0.87625 Excellent
+Rohan 85.000      88.000     CS       0.85000 Excellent
+  Raj 78.000      92.000     CS       0.78000      Good
+  Sam 82.000      87.000     IT       0.82000 Excellent
+ Neha 81.000      73.625     IT       0.81000 Excellent
+Reduced data:
+  Name     Grade
+ Yash      Good
+   Om      Good
+Rahul Excellent
+ Amit Excellent
+Rohan Excellent
+  Raj      Good
+  Sam Excellent
+ Neha Excellent
